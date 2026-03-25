@@ -86,3 +86,5 @@ python /path/to/checker.py . --staged-only --fail-on-critical
 ## License
 
 MIT
+- [GitHub Security Scanner](https://github.com/spinov001-art/github-security-scanner) — Scan repos for dependency vulnerabilities
+- [Git Secrets Audit](https://github.com/spinov001-art/git-secrets-audit) — Scan git history for leaked credentials
